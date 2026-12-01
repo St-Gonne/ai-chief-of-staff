@@ -60,6 +60,8 @@ Worth reading before the rules, honestly. Every one of them is an AI being confi
 
 Claude drafts almost everything here, including most of the wording of the operating rules. The decisions are mine: what the AI may touch, what always needs my approval, what gets flagged versus quietly fixed, and which of its recommendations I've rejected (there's a record of those too).
 
+Codex helped me [revise the public overview](https://github.com/St-Gonne/ai-chief-of-staff/pull/1) so readers could tell what was running and when I'd last checked it.
+
 [docs/OPERATING_RULES.md](docs/OPERATING_RULES.md) is a generalized version of the actual standing instructions the AI reads at the start of every session, with my personal data and named relationships taken out.
 
 And if you want the real thing: [docs/OPERATING_LAW.md](docs/OPERATING_LAW.md) is the full operating law behind those instructions, copied from the working vault with exactly two lines redacted (the ledger examples named real people and a real deal) and my name swapped for "the owner". That file hasn't changed since July; a note at its top says which parts were replaced since. It's the counterpart to the meeting system's control file... the conflict-resolution protocol, the provenance rules where AI-inferred claims decay unless confirmed, the vault's own health metrics, and the ladder by which the AI earns autonomy one category at a time.
