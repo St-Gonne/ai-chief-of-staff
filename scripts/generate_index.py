@@ -56,12 +56,15 @@ def main():
 
     # sweep all md for [gap], CONFLICT, and wikilink health
     gaps, conflicts, links, files_scanned = {}, {}, set(), 0
-    all_md_names = set()
+    # The generated page is a valid link target, but its summary repeats
+    # gap markers and broken links from the previous run.
+    all_md_names = {"index"}
     for root, dirs, fs in os.walk(VAULT):
         dirs[:] = [d for d in dirs if d not in (".git", ".obsidian")]
         for f in fs:
             if not f.endswith(".md"): continue
             p = os.path.join(root, f)
+            if p == OUT: continue
             rel = os.path.relpath(p, VAULT)
             all_md_names.add(f[:-3])
             t = read(p); files_scanned += 1
