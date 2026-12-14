@@ -78,6 +78,8 @@ Add the [handoff format](../templates/handoff.md) before you need it, not after.
 
 The [index generator](../scripts/generate_index.py) starts mattering at around 30 entities. Below that the map fits in your head. Above it, a hand-maintained index goes stale within days. Mine had drifted to 29 people when the real number was 41, which is what finally made me automate it.
 
+To try the generator without personal files, run `python3 -m unittest discover -s tests -v` from the repository root. The test builds a temporary vault, runs the generator twice and checks that a malformed ledger leaves the existing index intact. For your own vault, copy the script to `90_system/generate_index.py`. Create `00_index/`, the `people/`, `companies/` and `projects/` directories under `20_derived/`, and `30_ledger/ledger.md` with a `## Open` heading. The script replaces `00_index/index.md` on each successful run.
+
 On retrieval: don't reach for embeddings until plain search demonstrably misses something. Keep a log of the misses and decide from the log.
 
 ## If you take one thing
