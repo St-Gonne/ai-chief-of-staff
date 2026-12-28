@@ -61,6 +61,8 @@ Worth reading before the rules, honestly. Every one of them is an AI being confi
 Claude drafts almost everything here, including most of the wording of the operating rules. The decisions are mine: what the AI may touch, what always needs my approval, what gets flagged versus quietly fixed, and which of its recommendations I've rejected (there's a record of those too).
 
 Codex helped me [revise the public overview](https://github.com/St-Gonne/ai-chief-of-staff/pull/1) so readers could tell what was running and when I'd last checked it.
+Codex also contributed the [index fix](https://github.com/St-Gonne/ai-chief-of-staff/pull/3)
+that keeps generated content out of the source counts.
 
 [docs/OPERATING_RULES.md](docs/OPERATING_RULES.md) is a generalized version of the actual standing instructions the AI reads at the start of every session, with my personal data and named relationships taken out.
 
